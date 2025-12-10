@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 Forbidden</title>
+    <meta name="description" content="Not available - 403 Forbidden">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+    <style>
+        .font-heading { font-family: "Inter", serif; }
+        .font-body { font-family: "Inter", sans-serif; }
+        body { font-family: "Inter", sans-serif; }
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Brand -->
+                <div class="flex-shrink-0">
+                    <span class="font-heading text-xl font-bold text-gray-900">Professional Services</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-900 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#services" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="#quote" class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors">Get Quote</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="text-gray-900 block px-3 py-2 text-base font-medium">Home</a>
+                <a href="#services" class="text-gray-700 block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#about" class="text-gray-700 block px-3 py-2 text-base font-medium">About</a>
+                <a href="#contact" class="text-gray-700 block px-3 py-2 text-base font-medium">Contact</a>
+                <a href="#quote" class="bg-primary text-white block px-3 py-2 mx-3 rounded-lg text-base font-medium text-center">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Centered Overlay Hero -->
+    <section id="home" class="relative h-screen flex items-center justify-center text-center" style="background-image: url('hero-v2.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4">
+            <h1 class="font-heading text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Excellence in Every
+                <span class="text-accent">Detail</span>
+            </h1>
+            <p class="font-body text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed">
+                Professional services delivered with precision, reliability, and unwavering commitment to quality craftsmanship that exceeds expectations.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#services" class="bg-primary text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Explore Our Services
+                </a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300">
+                    Get Free Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section - Text-Heavy Informational -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Comprehensive Professional Services
+                </h2>
+                <p class="font-body text-xl text-gray-700 max-w-3xl mx-auto">
+                    We deliver exceptional results through our extensive range of specialized services, backed by years of experience and industry expertise.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <!-- Left Column - Detailed Information -->
+                <div class="space-y-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-star text-accent text-2xl mt-1"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-2xl font-bold text-gray-900 mb-4">Premium Quality Standards</h3>
+                                <p class="font-body text-gray-700 mb-4 leading-relaxed">
+                                    Every project undergoes rigorous quality control processes to ensure exceptional results. Our certified professionals use industry-leading techniques and premium materials to deliver work that stands the test of time.
+                                </p>
+                                <ul class="font-body text-gray-600 space-y-2">
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Certified professional technicians</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Premium grade materials only</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Comprehensive quality inspections</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Extended warranty coverage</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-users text-secondary text-2xl mt-1"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading text-2xl font-bold text-gray-900 mb-4">Expert Local Professionals</h3>
+                                <p class="font-body text-gray-700 mb-4 leading-relaxed">
+                                    Our team consists of highly skilled local professionals who understand the unique requirements and standards of our community. With extensive training and years of hands-on experience, we deliver solutions that exceed expectations.
+                                </p>
+                                <ul class="font-body text-gray-600 space-y-2">
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Licensed and insured professionals</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Continuous education and training</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>Local market expertise</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-primary mr-3"></i>24/7 customer support</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Service Categories -->
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="font-heading text-xl font-bold text-gray-900 mb-3">Residential Services</h4>
+                        <p class="font-body text-gray-600 mb-4">Complete home solutions from repairs to renovations, designed to enhance your living space and property value.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Home Repairs</span>
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Maintenance</span>
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Renovations</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="font-heading text-xl font-bold text-gray-900 mb-3">Commercial Solutions</h4>
+                        <p class="font-body text-gray-600 mb-4">Professional services tailored for businesses, ensuring minimal disruption while maximizing efficiency and results.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Office Spaces</span>
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Retail</span>
+                            <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm">Industrial</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                        <h4 class="font-heading text-xl font-bold text-gray-900 mb-3">Emergency Services</h4>
+                        <p class="font-body text-gray-600 mb-4">Rapid response services available 24/7 for urgent situations requiring immediate professional attention.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">24/7 Available</span>
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">Fast Response</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-primary p-6 rounded-xl shadow-lg text-white">
+                        <h4 class="font-heading text-xl font-bold mb-3">Flexible Financing Options</h4>
+                        <p class="font-body mb-4 text-blue-100">Make your project affordable with our flexible payment plans and financing solutions designed to fit your budget.</p>
+                        <a href="#contact" class="inline-flex items-center text-white font-semibold hover:text-blue-200 transition-colors">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Built on Trust,
+                        <span class="text-primary">Driven by Excellence</span>
+                    </h2>
+                    <div class="space-y-6 font-body text-lg text-gray-700 leading-relaxed">
+                        <p>
+                            For years, we have been the trusted choice for professional services in our community. Our commitment to excellence, attention to detail, and customer-first approach has earned us a reputation as the go-to experts for both residential and commercial projects.
+                        </p>
+                        <p>
+                            We understand that your property is one of your most valuable investments. That's why we approach every project with the same level of care and precision, whether it's a simple repair or a complex renovation. Our goal is not just to meet your expectations, but to exceed them.
+                        </p>
+                        <p>
+                            With a team of certified professionals, state-of-the-art equipment, and a commitment to using only premium materials, we ensure that every project is completed to the highest standards of quality and craftsmanship.
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-xl text-center">
+                        <div class="text-3xl font-bold text-primary mb-2">500+</div>
+                        <div class="text-gray-600 font-medium">Projects Completed</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center">
+                        <div class="text-3xl font-bold text-secondary mb-2">100%</div>
+                        <div class="text-gray-600 font-medium">Customer Satisfaction</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center">
+                        <div class="text-3xl font-bold text-accent mb-2">24/7</div>
+                        <div class="text-gray-600 font-medium">Emergency Support</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center">
+                        <div class="text-3xl font-bold text-primary mb-2">5★</div>
+                        <div class="text-gray-600 font-medium">Average Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Centered Minimal -->
+    <section id="quote" class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-12">
+                <i class="fas fa-tools text-accent text-6xl mb-8"></i>
+            </div>
+            <h2 class="font-heading text-4xl md:text-6xl font-bold text-white mb-8">
+                Ready to Get Started?
+            </h2>
+            <div class="max-w-2xl mx-auto mb-12">
+                <p class="font-body text-xl text-gray-300 leading-relaxed mb-8">
+                    Transform your vision into reality with our professional services. Contact us today for a free consultation and detailed quote tailored to your specific needs.
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="#contact" class="bg-accent text-white px-10 py-4 rounded-lg text-lg font-bold hover:bg-yellow-500 transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    Get Your Free Quote
+                </a>
+                <a href="tel:+1234567890" class="flex items-center text-white border-2 border-white px-10 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300">
+                    <i class="fas fa-phone mr-3"></i>
+                    Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-6">Get In Touch</h2>
+                <p class="font-body text-xl text-gray-700 max-w-2xl mx-auto">
+                    Ready to discuss your project? We're here to help bring your vision to life.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-12">
+                <!-- Contact Form -->
+                <div class="lg:col-span-2">
+                    <form class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                            <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option>Select a service...</option>
+                                <option>Residential Services</option>
+                                <option>Commercial Solutions</option>
+                                <option>Emergency Services</option>
+                                <option>Consultation</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Project Details</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-4 rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="bg-primary p-6 rounded-xl text-white">
+                        <h3 class="font-heading text-xl font-bold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-map-marker-alt mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Address</p>
+                                    <p class="text-blue-100">Professional Services Location</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-phone mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Phone</p>
+                                    <p class="text-blue-100">(555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-envelope mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Email</p>
+                                    <p class="text-blue-100">info@professionalservices.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-xl">
+                        <h3 class="font-heading text-xl font-bold text-gray-900 mb-4">Business Hours</h3>
+                        <div class="space-y-2 text-gray-700">
+                            <div class="flex justify-between">
+                                <span>Monday - Friday</span>
+                                <span>7:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Saturday</span>
+                                <span>8:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Sunday</span>
+                                <span>Emergency Only</span>
+                            </div>
+                            <div class="mt-4 p-3 bg-accent text-white rounded-lg text-sm font-medium text-center">
+                                24/7 Emergency Services Available
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Minimalist Single Column -->
+    <footer class="bg-gray-900 py-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-8">
+                <!-- Brand -->
+                <div>
+                    <h3 class="font-heading text-2xl font-bold text-white mb-2">Professional Services</h3>
+                    <p class="font-body text-gray-400">Excellence in every detail</p>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="flex flex-wrap justify-center gap-8 text-gray-300">
+                    <a href="#home" class="hover:text-white transition-colors">Home</a>
+                    <a href="#services" class="hover:text-white transition-colors">Services</a>
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                    <a href="#quote" class="hover:text-white transition-colors">Get Quote</a>
+                </div>
+
+                <!-- Social Media -->
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="pt-8 border-t border-gray-800">
+                    <p class="font-body text-gray-400 text-center">
+                        © 2024 Professional Services. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white', 'shadow-lg');
+                nav.classList.remove('bg-transparent');
+            } else {
+                nav.classList.add('bg-white', 'shadow-lg');
+                nav.classList.remove('bg-transparent');
+            }
+        });
+    });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+<script>
+  // Axe accessibility checker - add ?axe to URL to run
+  (function() {
+    if (!window.location.search.includes('axe')) return;
+
+    // Load axe-core
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/axe-core/4.8.3/axe.min.js';
+    script.onload = function() {
+      // Create results panel
+      const panel = document.createElement('div');
+      panel.id = 'axe-panel';
+      panel.style.cssText = 'position:fixed;top:0;right:0;width:400px;max-width:90vw;height:100vh;background:#1a1a2e;color:#eee;font-family:system-ui,sans-serif;font-size:14px;overflow-y:auto;z-index:999999;box-shadow:-4px 0 20px rgba(0,0,0,0.3);';
+
+      panel.innerHTML = '<div style="padding:20px;"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;"><h2 style="margin:0;font-size:18px;">♿ Axe Accessibility Report</h2><button onclick="document.getElementById(\'axe-panel\').remove()" style="background:none;border:none;color:#eee;font-size:24px;cursor:pointer;">×</button></div><div id="axe-status" style="padding:12px;background:#2d2d44;border-radius:8px;">Running accessibility check...</div><div id="axe-results" style="margin-top:16px;"></div></div>';
+      document.body.appendChild(panel);
+
+      // Run axe
+      axe.run(document, {
+        runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'] }
+      }).then(function(results) {
+        const status = document.getElementById('axe-status');
+        const resultsDiv = document.getElementById('axe-results');
+
+        const violations = results.violations || [];
+        const passes = results.passes || [];
+
+        if (violations.length === 0) {
+          status.innerHTML = '<span style="color:#4ade80;">✅ No WCAG 2.2 AA violations found!</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+        } else {
+          status.innerHTML = '<span style="color:#f87171;">❌ ' + violations.length + ' violation(s) found</span><br><small style="color:#888;">' + passes.length + ' checks passed</small>';
+
+          let html = '';
+          violations.forEach(function(v, i) {
+            const impactColors = { critical: '#dc2626', serious: '#f97316', moderate: '#eab308', minor: '#3b82f6' };
+            const color = impactColors[v.impact] || '#888';
+
+            html += '<div style="background:#2d2d44;border-radius:8px;padding:16px;margin-bottom:12px;border-left:4px solid ' + color + ';">';
+            html += '<div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:8px;">';
+            html += '<strong style="color:#fff;">' + (i+1) + '. ' + v.id + '</strong>';
+            html += '<span style="background:' + color + ';color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;text-transform:uppercase;">' + v.impact + '</span>';
+            html += '</div>';
+            html += '<p style="margin:0 0 8px 0;color:#ccc;">' + v.help + '</p>';
+            html += '<details style="margin-top:8px;"><summary style="cursor:pointer;color:#60a5fa;">View ' + v.nodes.length + ' affected element(s)</summary>';
+            html += '<div style="margin-top:8px;font-size:12px;">';
+            v.nodes.forEach(function(node) {
+              html += '<div style="background:#1a1a2e;padding:8px;border-radius:4px;margin-bottom:4px;overflow-x:auto;">';
+              html += '<code style="color:#f472b6;word-break:break-all;">' + node.html.replace(/</g, '&lt;').replace(/>/g, '&gt;').substring(0, 200) + '</code>';
+              if (node.failureSummary) {
+                html += '<p style="margin:8px 0 0 0;color:#fbbf24;">' + node.failureSummary.replace(/\n/g, '<br>') + '</p>';
+              }
+              html += '</div>';
+            });
+            html += '</div></details>';
+            html += '<a href="' + v.helpUrl + '" target="_blank" style="color:#60a5fa;font-size:12px;">Learn more →</a>';
+            html += '</div>';
+          });
+
+          resultsDiv.innerHTML = html;
+        }
+      }).catch(function(err) {
+        document.getElementById('axe-status').innerHTML = '<span style="color:#f87171;">Error: ' + err.message + '</span>';
+      });
+    };
+    document.head.appendChild(script);
+  })();
+</script>
+<script>
+  // Brand checker - add ?brand to URL to view branding
+  (function() {
+    if (!window.location.search.includes('brand')) return;
+
+    // Brand data embedded at build time
+    const brandData = {
+      colors: {
+        primary: '#430a19',
+        secondary: '#ea232b',
+        accent: '#481e2b'
+      },
+      fonts: {
+        heading: 'Inter',
+        body: 'Inter'
+      },
+      logo: null,
+      businessName: '403 Forbidden'
+    };
+
+    // Create brand panel
+    const panel = document.createElement('div');
+    panel.id = 'brand-panel';
+    panel.style.cssText = 'position:fixed;top:0;right:0;width:360px;max-width:90vw;height:100vh;background:#1e1e2e;color:#cdd6f4;font-family:system-ui,sans-serif;font-size:14px;overflow-y:auto;z-index:999999;box-shadow:-4px 0 20px rgba(0,0,0,0.4);transform:translateX(100%);transition:transform 0.3s ease;';
+
+    // Show panel with animation
+    setTimeout(() => panel.style.transform = 'translateX(0)', 50);
+
+    let html = '<div style="padding:24px;">';
+
+    // Header
+    html += '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #45475a;">';
+    html += '<h2 style="margin:0;font-size:20px;font-weight:600;color:#cba6f7;">🎨 Brand Guide</h2>';
+    html += '<button onclick="document.getElementById(\'brand-panel\').style.transform=\'translateX(100%)\';setTimeout(()=>document.getElementById(\'brand-panel\').remove(),300)" style="background:none;border:none;color:#cdd6f4;font-size:24px;cursor:pointer;padding:4px 8px;border-radius:4px;transition:background 0.2s;" onmouseover="this.style.background=\'#45475a\'" onmouseout="this.style.background=\'none\'">×</button>';
+    html += '</div>';
+
+    // Business Name
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 8px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Business</h3>';
+    html += '<div style="font-size:18px;font-weight:600;color:#f5e0dc;">' + brandData.businessName + '</div>';
+    html += '</div>';
+
+    // Logo Section
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 12px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Logo</h3>';
+    if (brandData.logo) {
+      html += '<div style="background:#313244;border-radius:12px;padding:20px;text-align:center;">';
+      html += '<img src="' + brandData.logo + '" alt="Logo" style="max-width:160px;max-height:80px;object-fit:contain;" onerror="this.parentElement.innerHTML=\'<span style=color:#f38ba8>Logo not found</span>\'">';
+      html += '<div style="margin-top:12px;font-size:12px;color:#a6adc8;font-family:monospace;background:#1e1e2e;padding:6px 10px;border-radius:6px;display:inline-block;">' + brandData.logo + '</div>';
+      html += '</div>';
+    } else {
+      html += '<div style="background:#313244;border-radius:12px;padding:20px;text-align:center;color:#a6adc8;">No logo specified</div>';
+    }
+    html += '</div>';
+
+    // Colors Section
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 12px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Colors</h3>';
+    html += '<div style="display:flex;flex-direction:column;gap:10px;">';
+
+    Object.entries(brandData.colors).forEach(([name, color]) => {
+      const isDark = parseInt(color.slice(1), 16) < 0x888888;
+      html += '<div style="display:flex;align-items:center;gap:12px;background:#313244;border-radius:10px;padding:12px;">';
+      html += '<div style="width:48px;height:48px;background:' + color + ';border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.2);flex-shrink:0;"></div>';
+      html += '<div style="flex:1;">';
+      html += '<div style="font-weight:600;text-transform:capitalize;color:#f5e0dc;">' + name + '</div>';
+      html += '<div style="font-family:monospace;font-size:13px;color:#cba6f7;margin-top:2px;">' + color + '</div>';
+      html += '<div style="font-size:11px;color:#a6adc8;margin-top:2px;">.' + (name === 'primary' ? 'bg-primary, text-primary' : name === 'secondary' ? 'bg-secondary, text-secondary' : 'bg-accent, text-accent') + '</div>';
+      html += '</div>';
+      html += '<button onclick="navigator.clipboard.writeText(\'' + color + '\').then(()=>{this.textContent=\'✓\';setTimeout(()=>this.textContent=\'Copy\',1000)})" style="background:#45475a;border:none;color:#cdd6f4;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:12px;transition:background 0.2s;" onmouseover="this.style.background=\'#585b70\'" onmouseout="this.style.background=\'#45475a\'">Copy</button>';
+      html += '</div>';
+    });
+
+    html += '</div>';
+    html += '</div>';
+
+    // Fonts Section
+    html += '<div style="margin-bottom:24px;">';
+    html += '<h3 style="margin:0 0 12px 0;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;">Typography</h3>';
+    html += '<div style="display:flex;flex-direction:column;gap:10px;">';
+
+    // Heading Font
+    html += '<div style="background:#313244;border-radius:10px;padding:16px;">';
+    html += '<div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;margin-bottom:8px;">Heading Font</div>';
+    html += '<div style="font-family:\'' + brandData.fonts.heading + '\', serif;font-size:24px;font-weight:700;color:#f5e0dc;margin-bottom:4px;">' + brandData.fonts.heading + '</div>';
+    html += '<div style="font-family:monospace;font-size:12px;color:#cba6f7;">.font-heading</div>';
+    html += '</div>';
+
+    // Body Font
+    html += '<div style="background:#313244;border-radius:10px;padding:16px;">';
+    html += '<div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#a6adc8;margin-bottom:8px;">Body Font</div>';
+    html += '<div style="font-family:\'' + brandData.fonts.body + '\', sans-serif;font-size:16px;color:#f5e0dc;margin-bottom:4px;">' + brandData.fonts.body + '</div>';
+    html += '<div style="font-family:monospace;font-size:12px;color:#cba6f7;">.font-body</div>';
+    html += '</div>';
+
+    html += '</div>';
+    html += '</div>';
+
+    // Footer
+    html += '<div style="padding-top:16px;border-top:1px solid #45475a;font-size:12px;color:#6c7086;text-align:center;">';
+    html += 'Variant 2 • Generated by Landing Page Builder';
+    html += '</div>';
+
+    html += '</div>';
+    panel.innerHTML = html;
+    document.body.appendChild(panel);
+  })();
+</script>
+</body>
+</html>
